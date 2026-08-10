@@ -76,6 +76,7 @@ EmuLua scripts for recording retro game sound to MIDI file or FlMML
 - [MilkyTracker](https://github.com/milkytracker/MilkyTracker) - A Fasttracker II compatible music editor.
 - [ft2-clone](https://github.com/8bitbubsy/ft2-clone) - Fasttracker 2 clone for Windows/macOS/Linux.
 - [openmpt](https://github.com/OpenMPT/openmpt) - A free Windows/Wine-based tracker and libopenmpt, a library to render tracker music.
+- [VPX](https://vpx-landing.vercel.app/) - Winamp-style module/tracker music player for Windows with a real-time oscilloscope visualizer, built on libopenmpt.
 - [Mednafen](https://mednafen.github.io/) - OpenGL and SDL, argument(command-line)-driven multi-system emulator.
 
 ## Nintendo
